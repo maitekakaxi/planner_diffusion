@@ -1,0 +1,23 @@
+2025-12-03 17:54:43,862 INFO    MainThread:88366 [wandb_setup.py:_flush():80] Current SDK version is 0.23.0
+2025-12-03 17:54:43,862 INFO    MainThread:88366 [wandb_setup.py:_flush():80] Configure stats pid to 88366
+2025-12-03 17:54:43,862 INFO    MainThread:88366 [wandb_setup.py:_flush():80] Loading settings from /root/.config/wandb/settings
+2025-12-03 17:54:43,863 INFO    MainThread:88366 [wandb_setup.py:_flush():80] Loading settings from /mnt/workspace/Diffusion-Planner/wandb/settings
+2025-12-03 17:54:43,863 INFO    MainThread:88366 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-12-03 17:54:43,863 INFO    MainThread:88366 [wandb_init.py:setup_run_log_directory():713] Logging user logs to ./training_log/diffusion-planner-training/2025-12-03-17:54:40/wandb/offline-run-20251203_175443-7k8oarsm/logs/debug.log
+2025-12-03 17:54:43,863 INFO    MainThread:88366 [wandb_init.py:setup_run_log_directory():714] Logging internal logs to ./training_log/diffusion-planner-training/2025-12-03-17:54:40/wandb/offline-run-20251203_175443-7k8oarsm/logs/debug-internal.log
+2025-12-03 17:54:43,864 INFO    MainThread:88366 [wandb_init.py:init():840] calling init triggers
+2025-12-03 17:54:43,864 INFO    MainThread:88366 [wandb_init.py:init():845] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-12-03 17:54:43,864 INFO    MainThread:88366 [wandb_init.py:init():888] starting backend
+2025-12-03 17:54:44,162 INFO    MainThread:88366 [wandb_init.py:init():891] sending inform_init request
+2025-12-03 17:54:44,170 INFO    MainThread:88366 [wandb_init.py:init():899] backend started and connected
+2025-12-03 17:54:44,171 INFO    MainThread:88366 [wandb_init.py:init():969] updated telemetry
+2025-12-03 17:54:44,172 INFO    MainThread:88366 [wandb_init.py:init():993] communicating run to backend with 90.0 second timeout
+2025-12-03 17:54:44,277 INFO    MainThread:88366 [wandb_init.py:init():1040] starting run threads in backend
+2025-12-03 17:54:44,391 INFO    MainThread:88366 [wandb_run.py:_console_start():2504] atexit reg
+2025-12-03 17:54:44,391 INFO    MainThread:88366 [wandb_run.py:_redirect():2352] redirect: wrap_raw
+2025-12-03 17:54:44,391 INFO    MainThread:88366 [wandb_run.py:_redirect():2421] Wrapping output streams.
+2025-12-03 17:54:44,391 INFO    MainThread:88366 [wandb_run.py:_redirect():2444] Redirects installed.
+2025-12-03 17:54:44,392 INFO    MainThread:88366 [wandb_init.py:init():1080] run started, returning control to user process
+2025-12-03 17:54:44,393 INFO    MainThread:88366 [wandb_run.py:_config_callback():1385] config_cb None None {'name': 'diffusion-planner-training', 'save_dir': '.', 'train_set': '/mnt/workspace/dataset/diffusion_planner_cache0/', 'train_set_list': '/mnt/workspace/Diffusion-Planner/diffusion_planner_training_local.json', 'future_len': 80, 'time_len': 21, 'agent_state_dim': 11, 'agent_num': 32, 'static_objects_state_dim': 10, 'static_objects_num': 5, 'lane_len': 20, 'lane_state_dim': 12, 'lane_num': 70, 'route_len': 20, 'route_state_dim': 12, 'route_num': 25, 'augment_prob': 0.5, 'normalization_file_path': 'normalization.json', 'use_data_augment': True, 'num_workers': 2, 'pin_mem': False, 'seed': 3407, 'train_epochs': 500, 'save_utd': 20, 'batch_size': 2048, 'learning_rate': 0.0005, 'warm_up_epoch': 5, 'encoder_drop_path_rate': 0.1, 'decoder_drop_path_rate': 0.1, 'alpha_planning_loss': 1.0, 'device': 'cuda', 'use_ema': True, 'encoder_depth': 3, 'decoder_depth': 3, 'num_heads': 6, 'hidden_dim': 192, 'diffusion_model_type': 'x_start', 'predicted_neighbor_num': 10, 'resume_model_path': None, 'use_wandb': False, 'notes': '', 'ddp': True, 'port': '22323', 'state_normalizer': '<diffusion_planner.utils.normalizer.StateNormalizer object at 0x7f03124a1850>', 'observation_normalizer': '<diffusion_planner.utils.normalizer.ObservationNormalizer object at 0x7f03124a18b0>', 'guidance_fn': None}
+2025-12-03 17:54:44,394 INFO    MainThread:88366 [wandb_run.py:_tensorboard_callback():1596] tensorboard callback: ./training_log/diffusion-planner-training/2025-12-03-17:54:40//tb, True

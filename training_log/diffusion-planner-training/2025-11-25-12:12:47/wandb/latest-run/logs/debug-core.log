@@ -1,0 +1,7 @@
+{"time":"2025-11-25T12:12:51.288776766+08:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpogoyaaol/port-53044.txt","pid":53044,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-11-25T12:12:51.289831389+08:00","level":"INFO","msg":"server: will exit if parent process dies","ppid":53044}
+{"time":"2025-11-25T12:12:51.289809811+08:00","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-53044-53096-2336333272/socket","Net":"unix"}}
+{"time":"2025-11-25T12:12:51.452965344+08:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2025-11-25T12:12:51.467646295+08:00","level":"INFO","msg":"handleInformInit: received","streamId":"fgev92hs","id":"1(@)"}
+{"time":"2025-11-25T12:12:51.577221483+08:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"fgev92hs","id":"1(@)"}
+{"time":"2025-11-25T16:16:55.932423225+08:00","level":"INFO","msg":"server: parent process exited, terminating service process"}

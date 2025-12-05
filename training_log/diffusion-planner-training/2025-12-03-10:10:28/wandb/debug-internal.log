@@ -1,0 +1,11 @@
+{"time":"2025-12-03T10:10:31.937065442+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-12-03T10:10:32.043991077+08:00","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2025-12-03T10:10:32.044029742+08:00","level":"INFO","msg":"stream: created new stream","id":"pl1d874y"}
+{"time":"2025-12-03T10:10:32.04405912+08:00","level":"INFO","msg":"handler: started","stream_id":"pl1d874y"}
+{"time":"2025-12-03T10:10:32.044184036+08:00","level":"INFO","msg":"stream: started","id":"pl1d874y"}
+{"time":"2025-12-03T10:10:32.044202528+08:00","level":"INFO","msg":"sender: started","stream_id":"pl1d874y"}
+{"time":"2025-12-03T10:10:32.044204036+08:00","level":"INFO","msg":"writer: started","stream_id":"pl1d874y"}
+{"time":"2025-12-03T10:10:32.044559917+08:00","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}
+{"time":"2025-12-03T10:10:42.165171971+08:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-12-03T10:10:42.165259988+08:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/mnt/workspace/Diffusion-Planner/training_log/diffusion-planner-training/2025-12-03-10:10:28/tb\")","namespace":""}
+{"time":"2025-12-03T10:10:42.165650535+08:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/mnt/workspace/Diffusion-Planner/training_log/diffusion-planner-training/2025-12-03-10:10:28/tb/events.out.tfevents.1764727832.dsw-659854-df77fb4d-tgxv4.2990247.0","runPath":"training_log/diffusion-planner-training/2025-12-03-10:10:28/tb/events.out.tfevents.1764727832.dsw-659854-df77fb4d-tgxv4.2990247.0"}

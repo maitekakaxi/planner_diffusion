@@ -1,0 +1,15 @@
+{"time":"2025-11-25T16:24:20.170131917+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-11-25T16:24:20.278140025+08:00","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2025-11-25T16:24:20.27818854+08:00","level":"INFO","msg":"stream: created new stream","id":"ctt72hfj"}
+{"time":"2025-11-25T16:24:20.278219333+08:00","level":"INFO","msg":"handler: started","stream_id":"ctt72hfj"}
+{"time":"2025-11-25T16:24:20.278364811+08:00","level":"INFO","msg":"stream: started","id":"ctt72hfj"}
+{"time":"2025-11-25T16:24:20.278381+08:00","level":"INFO","msg":"writer: started","stream_id":"ctt72hfj"}
+{"time":"2025-11-25T16:24:20.278391324+08:00","level":"INFO","msg":"sender: started","stream_id":"ctt72hfj"}
+{"time":"2025-11-25T16:24:20.27895001+08:00","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}
+{"time":"2025-11-25T16:24:30.401541731+08:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-11-25T16:24:30.401607354+08:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/mnt/workspace/Diffusion-Planner/training_log/diffusion-planner-training/2025-11-25-16:24:16/tb\")","namespace":""}
+{"time":"2025-11-25T16:24:30.401916721+08:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/mnt/workspace/Diffusion-Planner/training_log/diffusion-planner-training/2025-11-25-16:24:16/tb/events.out.tfevents.1764059060.dsw-659854-df77fb4d-tgxv4.222366.0","runPath":"training_log/diffusion-planner-training/2025-11-25-16:24:16/tb/events.out.tfevents.1764059060.dsw-659854-df77fb4d-tgxv4.222366.0"}
+{"time":"2025-11-28T16:46:49.061296506+08:00","level":"INFO","msg":"stream: closing","id":"ctt72hfj"}
+{"time":"2025-11-28T16:46:49.06180952+08:00","level":"INFO","msg":"handler: closed","stream_id":"ctt72hfj"}
+{"time":"2025-11-28T16:46:49.061892476+08:00","level":"INFO","msg":"sender: closed","stream_id":"ctt72hfj"}
+{"time":"2025-11-28T16:46:49.061907191+08:00","level":"INFO","msg":"stream: closed","id":"ctt72hfj"}

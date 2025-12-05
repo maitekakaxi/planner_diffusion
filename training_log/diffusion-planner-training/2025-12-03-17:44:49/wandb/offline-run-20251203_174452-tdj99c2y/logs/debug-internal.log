@@ -1,0 +1,15 @@
+{"time":"2025-12-03T17:44:53.252474676+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.0"}
+{"time":"2025-12-03T17:44:53.356843898+08:00","level":"WARN","msg":"featurechecker: GraphQL client is nil, skipping feature loading"}
+{"time":"2025-12-03T17:44:53.35693896+08:00","level":"INFO","msg":"stream: created new stream","id":"tdj99c2y"}
+{"time":"2025-12-03T17:44:53.356959579+08:00","level":"INFO","msg":"handler: started","stream_id":"tdj99c2y"}
+{"time":"2025-12-03T17:44:53.357048847+08:00","level":"INFO","msg":"writer: started","stream_id":"tdj99c2y"}
+{"time":"2025-12-03T17:44:53.357058698+08:00","level":"INFO","msg":"stream: started","id":"tdj99c2y"}
+{"time":"2025-12-03T17:44:53.35706012+08:00","level":"INFO","msg":"sender: started","stream_id":"tdj99c2y"}
+{"time":"2025-12-03T17:44:53.357480585+08:00","level":"WARN","msg":"runupserter: server does not expand metric globs but the x_server_side_expand_glob_metrics setting is set; ignoring"}
+{"time":"2025-12-03T17:45:03.51682865+08:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-12-03T17:45:03.516892868+08:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/mnt/workspace/Diffusion-Planner/training_log/diffusion-planner-training/2025-12-03-17:44:49/tb\")","namespace":""}
+{"time":"2025-12-03T17:45:03.517553962+08:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/mnt/workspace/Diffusion-Planner/training_log/diffusion-planner-training/2025-12-03-17:44:49/tb/events.out.tfevents.1764755093.dsw-669818-6dc945dbd5-hkg86.70194.0","runPath":"training_log/diffusion-planner-training/2025-12-03-17:44:49/tb/events.out.tfevents.1764755093.dsw-669818-6dc945dbd5-hkg86.70194.0"}
+{"time":"2025-12-03T17:46:44.353965032+08:00","level":"INFO","msg":"stream: closing","id":"tdj99c2y"}
+{"time":"2025-12-03T17:46:44.354221708+08:00","level":"INFO","msg":"handler: closed","stream_id":"tdj99c2y"}
+{"time":"2025-12-03T17:46:44.354249156+08:00","level":"INFO","msg":"sender: closed","stream_id":"tdj99c2y"}
+{"time":"2025-12-03T17:46:44.354256055+08:00","level":"INFO","msg":"stream: closed","id":"tdj99c2y"}
